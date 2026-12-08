@@ -60,6 +60,9 @@ RUN ansible.sh vme
 COPY ibek-support-infn/CaenV965/ CaenV965/
 RUN ansible.sh CaenV965
 
+COPY ibek-support-infn/VMIO12/ VMIO12/
+RUN ansible.sh VMIO12
+
 # the IOC: built for RTEMS-pc686 only (bin/RTEMS-pc686/ioc.boot)
 COPY ioc/ ${SOURCE_FOLDER}/ioc
 RUN ansible.sh ioc
