@@ -69,6 +69,9 @@ RUN ansible.sh SemHodoscope
 COPY ibek-support-infn/DafneBcm/ DafneBcm/
 RUN ansible.sh DafneBcm
 
+COPY ibek-support-infn/DafneKck/ DafneKck/
+RUN ansible.sh DafneKck
+
 # the IOC: built for RTEMS-pc686 only (bin/RTEMS-pc686/ioc.boot)
 COPY ioc/ ${SOURCE_FOLDER}/ioc
 RUN ansible.sh ioc
